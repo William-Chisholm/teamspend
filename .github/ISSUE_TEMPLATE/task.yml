@@ -1,0 +1,66 @@
+name: Task / maintenance
+description: Track implementation, technical debt, documentation, or maintenance work.
+title: "task: "
+labels:
+  - "type: task"
+  - "needs-triage"
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What needs to be done?
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why is this needed?
+      description: Explain the value, risk, or problem this work addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and approach
+      description: Known requirements, constraints, dependencies, or a proposed approach.
+    validations:
+      required: false
+  - type: textarea
+    id: completion
+    attributes:
+      label: Definition of done
+      description: List the verifiable outcomes needed to close this task.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested priority
+      options:
+        - Not sure
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Likely area
+      options:
+        - Not sure
+        - Frontend
+        - Backend
+        - Database
+        - API
+        - Auth
+        - UX
+        - Infrastructure
+        - Testing
+    validations:
+      required: true
