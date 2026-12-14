@@ -1,0 +1,63 @@
+name: Research / technical spike
+description: Investigate an open question and recommend a direction.
+title: "research: "
+labels:
+  - "type: research"
+  - "needs-triage"
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question to answer
+      description: State the uncertainty or decision this research should resolve.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Background and constraints
+      description: What is already known? Include relevant product, technical, or operational constraints.
+    validations:
+      required: true
+  - type: textarea
+    id: investigation
+    attributes:
+      label: Investigation areas
+      description: What options, evidence, or trade-offs should be examined?
+    validations:
+      required: false
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Expected deliverable
+      description: Define the output, such as a recommendation, decision record, prototype, or follow-up issues.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested priority
+      options:
+        - Not sure
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Likely area
+      options:
+        - Not sure
+        - Frontend
+        - Backend
+        - Database
+        - API
+        - Auth
+        - UX
+        - Infrastructure
+        - Testing
+    validations:
+      required: true
